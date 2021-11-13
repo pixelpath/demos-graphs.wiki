@@ -1,8 +1,4 @@
-<html>
-<head><title> Desmos graphs - visual list </title>
-<style>div { display:inline-block; width : 200px; height: 250px; padding: 10px;} div img { height: 200px;  width:  200px;}</style>
-</head>
-<body>
+
 <hr><center><h1>My Desmos Graphs visual list</h1> </center><hr>
 ( 820 graphs. )</br>
 <div><a href=https://www.desmos.com/calculator/7izetmhel2><img src=https://saved-work.desmos.com/calc_thumbs/production/7izetmhel2.png></br>tan次郎</a></div>
@@ -825,4 +821,3 @@
 <div><a href=https://www.desmos.com/calculator/yfrfwjazan><img src=https://saved-work.desmos.com/calc_thumbs/production/yfrfwjazan.png></br>Gear Test</a></div>
 <div><a href=https://www.desmos.com/calculator/f5jdu4qbhy><img src=https://saved-work.desmos.com/calc_thumbs/production/f5jdu4qbhy.png></br>Parametric Spur Gear 2</a></div>
 <div><a href=https://www.desmos.com/calculator/thfuetzy2p><img src=https://saved-work.desmos.com/calc_thumbs/production/thfuetzy2p.png></br>Parametric Spur Gear</a></div>
-</body></html>
